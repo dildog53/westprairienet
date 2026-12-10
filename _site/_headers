@@ -1,0 +1,10 @@
+# Replace "westprairienet" with your actual Cloudflare Pages project name.
+# Keeps the *.pages.dev copy of the site out of Google.
+https://westprairienet.pages.dev/*
+  X-Robots-Tag: noindex
+
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
